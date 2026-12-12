@@ -20,7 +20,7 @@ I'm also exploring LLM integrations · AI agents · data-driven systems
 
 ### Contact
 I'm open to technical discussions, constructive feedback, collaboration, open-source contributions, and job or internship opportunities.
-- **LinkedIn:** [https://www.linkedin.com/in/ömer-faruk-ari-490413402?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- **LinkedIn:** [linkedin/OmerFarukAri](https://www.linkedin.com/in/ömer-faruk-ari-490413402?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Email:** [omerfrkari@gmail.com]
 - **Portfolio:** [It'sNotAvaible]
 
