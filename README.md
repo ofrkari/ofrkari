@@ -43,5 +43,3 @@ I'm open to technical discussions, constructive feedback, collaboration, open-so
 - Web3.py, Ethereum, Solidity
 **Design & Engineering**
 - Google Stitch, REST API
-�
-�
