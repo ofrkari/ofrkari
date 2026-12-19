@@ -25,7 +25,6 @@ I'm open to technical discussions, constructive feedback, collaboration, open-so
 - **Portfolio:** [It'sNotAvaible]
 
 ### Tech Stack that I am familiar with
-**Programming Languages**
 - Python, JavaScript, TypeScript, C, C#, Java, PHP
 **Frontend Development**
 - HTML5, React, Next.js, Tailwind CSS
